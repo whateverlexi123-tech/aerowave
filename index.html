@@ -97,8 +97,8 @@ background:radial-gradient(ellipse at 50% 0,#b6f07a 0,#5cc83a 35%,#2f9a26 75%);b
     </div>
     <div class="stage">
       <div class="hill"></div>
-      <div class="win" style="position:relative"><img src="img/discover.webp" alt="AeroWave's Discover music page with fresh songs and top tracks" width="1000" height="645"></div>
-      <div class="phone"><img src="img/phone.webp" alt="AeroWave's phone layout showing the video feed" width="400" height="820"></div>
+      <div class="win" style="position:relative"><img src="discover.webp" alt="AeroWave's Discover music page with fresh songs and top tracks" width="1000" height="645"></div>
+      <div class="phone"><img src="phone.webp" alt="AeroWave's phone layout showing the video feed" width="400" height="820"></div>
     </div>
   </div>
 </section>
@@ -127,7 +127,7 @@ background:radial-gradient(circle at 35% 30%,#fff 0 15%,#7fd3ff 40%,#1677d2)}
     <button role="tab" aria-selected="false" data-t="4">Profiles</button>
   </div>
   <div class="tourbox">
-    <div class="win"><img id="tourImg" src="img/discover.webp" alt="" width="1000" height="645"></div>
+    <div class="win"><img id="tourImg" src="discover.webp" alt="" width="1000" height="645"></div>
     <div class="tourtext glass" style="padding:26px" id="tourText"></div>
   </div>
 </div></section>
@@ -240,11 +240,11 @@ document.getElementById("feat").innerHTML = feats.map(([ic, a, b, t, p]) =>
   `<div class="card glass"><span class="orb" style="${orb(a, b)}">${icon(I[ic])}</span><h3>${t}</h3><p>${p}</p></div>`).join("");
 
 const tour = [
-  ["img/discover.webp", "Music", "Find your next favourite song", "Fresh drops from everyone, plus the top songs ranked by plays.", ["Tap a song to play it right away", "Like songs to save them", "Your own music folder works too"]],
-  ["img/feed.webp", "Videos", "Scroll, watch, repeat", "A full-screen video feed that keeps going as long as you do.", ["Swipe or scroll to the next video", "Like and report right from the video", "Post your own clips"]],
-  ["img/messages.webp", "Messages", "Talk to your friends", "Private one-on-one chats that update live.", ["Send pictures", "See when they've read it", "Turn off messages from strangers"]],
-  ["img/servers.webp", "Servers", "A place for your group", "Channels for different topics and a live list of who's online.", ["Invite friends with a code", "Owners can kick and ban", "Unread dots on every channel"]],
-  ["img/profile.webp", "Profiles", "Show off your sound", "Your profile has a Music tab with your popular songs and a Videos tab.", ["Banner, avatar and bio", "Play counts on every song", "Pick a theme that's yours"]],
+  ["discover.webp", "Music", "Find your next favourite song", "Fresh drops from everyone, plus the top songs ranked by plays.", ["Tap a song to play it right away", "Like songs to save them", "Your own music folder works too"]],
+  ["feed.webp", "Videos", "Scroll, watch, repeat", "A full-screen video feed that keeps going as long as you do.", ["Swipe or scroll to the next video", "Like and report right from the video", "Post your own clips"]],
+  ["messages.webp", "Messages", "Talk to your friends", "Private one-on-one chats that update live.", ["Send pictures", "See when they've read it", "Turn off messages from strangers"]],
+  ["servers.webp", "Servers", "A place for your group", "Channels for different topics and a live list of who's online.", ["Invite friends with a code", "Owners can kick and ban", "Unread dots on every channel"]],
+  ["profile.webp", "Profiles", "Show off your sound", "Your profile has a Music tab with your popular songs and a Videos tab.", ["Banner, avatar and bio", "Play counts on every song", "Pick a theme that's yours"]],
 ];
 const tImg = document.getElementById("tourImg"), tText = document.getElementById("tourText");
 function showTour(i) {
